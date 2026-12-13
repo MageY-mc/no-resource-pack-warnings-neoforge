@@ -1,12 +1,13 @@
 {
-	"required": true,
-	"minVersion": "0.8",
-	"package": "no.resource.pack.warnings.mixin",
-	"client": [
-		"client.OptionsMixin",
-		"client.PackEntryMixin"
-	],
-	"injectors": {
-		"defaultRequire": 1
-	}
+  "required": true,
+  "minVersion": "0.8",
+  "package": "no.resource.pack.warnings.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "client.OptionsMixin",
+    "client.PackEntryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }
